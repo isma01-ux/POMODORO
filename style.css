@@ -1,0 +1,122 @@
+/* ==========================================
+   1. STYLES GÉNÉRAUX ET CENTRAGE (AMBIANCE DOUCE)
+   ========================================== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fff5f5 0%, #f0e4f4 100%); /* Dégradé doux rose/violet pastel */
+    color: #5a4a4a; /* Un gris-brun foncé plus doux que le noir pur */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Boîte principale (Le boîtier du timer) */
+.pomodoro-container {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.95); /* Blanc pur légèrement transparent */
+    padding: 50px 60px;
+    border-radius: 24px;       /* Angles très arrondis et doux */
+    box-shadow: 0 10px 40px rgba(224, 182, 194, 0.2); /* Ombre teintée rose très légère */
+}
+
+/* ==========================================
+   2. TYPOGRAPHIE (TITRE ET TIMER)
+   ========================================== */
+#status {
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+    color: #ff85a2; /* Rose pastel dynamique pour le mode Travail */
+}
+
+#timer {
+    font-size: 6.5rem;
+    font-weight: 300; /* Écriture plus fine et élégante */
+    font-family: 'Courier New', Courier, monospace;
+    color: #4a3b42;
+    margin-bottom: 35px;
+}
+
+/* ==========================================
+   3. LES BOUTONS (STYLE PASTEL ET APPLAT)
+   ========================================== */
+.controls {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+button {
+    padding: 14px 28px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    border: none;
+    border-radius: 50px; /* Boutons complètement arrondis en forme de pilule */
+    transition: all 0.3s ease;
+}
+
+/* Styles spécifiques à chaque bouton */
+#start {
+    background-color: #ffb3c6; /* Rose poudré */
+    color: #ffffff;
+}
+
+#pause {
+    background-color: #ffe5ec; /* Rose très clair / Blanc cassé */
+    color: #ff758f;            /* Écriture rose plus foncée pour le contraste */
+}
+
+#reset {
+    background-color: #e2e2e2; /* Gris clair neutre et doux */
+    color: #7a7a7a;
+}
+
+/* Effets au survol de la souris (Hover) */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 133, 162, 0.15); /* Petite lueur au survol */
+    filter: brightness(0.98);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+  /* ==========================================
+   4. BONUS : THÈME VISUEL MODE PAUSE
+   ========================================== */
+
+/* Quand le body a la classe "pause-theme", on change le fond en vert-bleu pastel */
+body.pause-theme {
+    background: linear-gradient(135deg, #f0f9f6 0%, #e3f2fd 100%);
+    color: #3b4a45;
+}
+
+/* On adoucit l'ombre de la boîte en mode pause */
+body.pause-theme .pomodoro-container {
+    box-shadow: 0 10px 40px rgba(182, 224, 210, 0.2);
+}
+
+/* Le titre passe en vert d'eau / menthe */
+body.pause-theme #status {
+    color: #2ecc71; 
+}
+
+/* Le bouton Start devient vert d'eau */
+body.pause-theme #start {
+    background-color: #a8e6cf;
+    color: #2c4a3e;
+}
+
+/* Le bouton Pause change aussi de style */
+body.pause-theme #pause {
+    background-color: #dcedc1;
+    color: #4b6138;
+}

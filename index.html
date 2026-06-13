@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Pastel</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+    
+        .settings {
+            margin-top: 25px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        .settings input {
+            width: 45px;
+            border: 1px solid #e2e2e2;
+            border-radius: 6px;
+            padding: 3px;
+            text-align: center;
+        }
+        #sessions {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            font-style: italic;
+            opacity: 0.7;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="pomodoro-container">
+        
+        <div id="status">TRAVAIL</div>
+        
+        <div id="timer">25:00</div>
+        
+
+        <div class="controls">
+            <button id="start">START</button>
+            <button id="pause">PAUSE</button>
+            <button id="reset">RESET</button>
+        </div>
+
+        
+        <div id="sessions">0 session(s)</div>
+
+        <div class="settings">
+            <label>Travail: <input type="number" id="travail-input" value="25" min="1"></label>
+            <label>Pause: <input type="number" id="Pause-input" value="5" min="1"></label>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
